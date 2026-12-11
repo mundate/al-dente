@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: al-dente-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/aldente}
+    username: ${DB_USERNAME:aldente}
+    password: ${DB_PASSWORD:aldente}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
